@@ -2,3 +2,5 @@
 /.castor/vendor/
 /build/
 /public/*/build/
+# What composer, in Docker and without a home, leaves in the applications
+/apps/*/.subversion/

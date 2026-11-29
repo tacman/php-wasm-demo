@@ -7,11 +7,10 @@
 /vendor/twbs/
 # The browsers that take WOFF take WOFF2, that the stylesheet lists first
 /public/assets/vendor/lato-font/**/*.woff
-# The application only asks symfony/intl for the names of the locales
+# The application only asks symfony/intl for the names of the locales. Since
+# Symfony 8.2, it builds them from the names of the languages, the scripts and
+# the regions: only the currencies and the time zones are left out
 /vendor/symfony/intl/Resources/data/currencies/
-/vendor/symfony/intl/Resources/data/languages/
-/vendor/symfony/intl/Resources/data/regions/
-/vendor/symfony/intl/Resources/data/scripts/
 /vendor/symfony/intl/Resources/data/timezones/
 # What the application never runs
 /vendor/**/Tests/
